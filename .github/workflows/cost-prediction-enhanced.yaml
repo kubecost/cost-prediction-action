@@ -5,9 +5,15 @@ on:
     branches: [main, master]
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   # Job 1: Basic prediction (no delta mode)
   basic-prediction:
+    permissions:
+      contents: read
+      pull-requests: write
     name: Basic Cost Prediction
     runs-on: ubuntu-latest
     steps:
@@ -51,6 +57,9 @@ jobs:
 
   # Job 2: Delta mode with cost thresholds
   delta-prediction-with-thresholds:
+    permissions:
+      contents: read
+      pull-requests: write
     name: Delta Prediction with Thresholds
     runs-on: ubuntu-latest
     steps:

@@ -18,6 +18,9 @@ on:
           - budget-pass     # Budget check against a budget with headroom
           - budget-fail     # Budget check against an already-over-limit budget
 
+permissions:
+  contents: read
+
 jobs:
   # ── Scenario: basic ─────────────────────────────────────────────────────────
   basic-prediction:

@@ -7,6 +7,9 @@ on:
       - 'feature/**'
       - 'test/**'
 
+permissions:
+  contents: read
+
 jobs:
   test-delta-mode:
     name: Test Delta Mode
